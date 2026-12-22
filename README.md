@@ -62,3 +62,4 @@ Set a master key before the first launch, even on a local box. The user sees too
 Meilisearch is an open-source project maintained by Meilisearch SAS. Windows behavior can differ slightly between server versions, so the dashboard and docs are the reference for any given release.
 
 <!-- m:b8e0a94ecc -->
+
